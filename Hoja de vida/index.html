@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <title>CV Diego Rodriguez</title>
+
+<style>
+    .name{
+        width:100% ;
+        height: 300px; ;
+        background: gray;
+        transform: skewY(-5deg);
+    }
+
+    body{
+        margin:0;
+        padding: 0;
+        background: floralwhite;
+    }
+.name .content{
+    width: 50%;
+    height: 50%;
+    position: absolute;
+    left: 25%;
+}
+.name .content .p-1{
+    color: black;
+    font-family:"Open Sans",serif;
+    font-weight: bold;
+    font-size: 45px;
+    transform: skewY(5deg);
+    margin-bottom: 0;
+}
+.name .content .p-2{
+    color: black;
+    font-family:"Open Sans",serif;
+    font-size: 25px;
+    transform: skewY(5deg);
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.info{
+    width:90%;
+    height: auto;
+    background: #dee7e7;
+    margin: 5% auto;
+
+    padding: 20px;
+}
+.info .tituloseccion{
+    color: black;
+    font-family: 'Gill Sans', sans-serif;
+    font-size: xx-large;
+    text-align: center;
+    font-weight: bolder;
+    border-bottom: 2px grey dashed ;
+}
+.info .titulonombre{
+    color: black;
+    font-family: 'Gill Sans', sans-serif;
+    font-weight: bolder;
+    font-size: larger;
+    display: inline;
+}
+.info .Infonombre{
+    color: black;
+    font-family: 'Gill Sans', sans-serif;
+    font-weight: normal;
+    font-size: larger;
+    display: inline;
+}
+.name .img{
+    position: absolute;
+    top: 18%;
+    right: 5%;
+    width: 180px;
+    height: 180px;
+    border-radius: 100%;
+    transform: skewY(5deg);
+    overflow: hidden;
+}
+.name .img img{
+    width:180px ;
+    height: 320px;
+}
+</style>
+</head>
+<body>
+    <!--Creacion de la division-->
+    <!--Creacion de la clase acerca de perfil laboral en la division-->
+    <div class="name">         
+        <div class="img">
+        <img src="img/Hoja de vida.jpeg" alt="">
+    </div>
+        <div class="content">
+            <p class="p-1">Diego Rodriguez Moncada</p><br>
+            <p class="p-2">22 años , profesional</p><br>  
+        </div>
+    </div>
+    <div class="info">
+        <p class="tituloseccion">Informacion personal</p>
+        <p class="titulonombre">Nombres y apellidos:</p>
+        <p class="Infonombre">  Diego Rodriguez Moncada</p><br>
+        <p class="titulonombre">Telefono:</p>
+        <p class="Infonombre"> (+57)3209610173</p><br>
+        <p class="titulonombre">Email:</p>
+        <p class="Infonombre"> diego.rodriguez.moncada@pi.edu.co</p><br>
+
+    </div>
+
+    <div class="info">
+        <p class="tituloseccion">Estudios</p>
+        <p class="infonombre">Bachiller completo y en este momento estoy estudiando desarrollo de sofware y aplicativos moviles.Persona responsable,respertuosa y puntual. Comprometido con las actividades asignadas</p>
+    </div>
+</body>
+</html>
